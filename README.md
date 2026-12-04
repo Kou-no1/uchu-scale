@@ -1,11 +1,12 @@
 # 宇宙のものさし / Cosmic Scale Lab
 
-まなびたねの宇宙学習用 Web アプリ。26の天体・人工衛星・宇宙の広がりを、数値に基づく共通縮尺で体感します。
+まなびたねの宇宙学習用 Web アプリ。28の天体・人工衛星・宇宙の広がりを、数値に基づく共通縮尺で体感します。
 
 ## 機能
 - 10 m〜10^28 m の対数スケール・自動探検・ジャンプ
 - 任意の2項目を選択する同一縮尺比較、地球・太陽との倍率
 - 天体図鑑（検索・分類）と大きさクイズ
+- 極超巨星・候補（VY星、ウェスタールンド1-26）、太陽との直径比と推定値の注意
 - スマートフォン、タブレット、PC に対応。依存ライブラリ・APIキー・ログイン不要
 
 ## 起動・公開
@@ -22,3 +23,5 @@ index.html をブラウザーで開きます。GitHub Pages は Settings → Pag
 - [NASA Media Usage Guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/)
 
 NASAによる承認・推奨を意味しません。
+
+極超巨星の出典: [VY CMa の半径推定（2012年）](https://doi.org/10.1051/0004-6361/201219126)、[NASA Westerlund 1-26 の解説（2017年）](https://science.nasa.gov/missions/hubble/hubble-homes-in-on-a-hypergiants-home/)。画像はVY星の想像図とウェスタールンド1星団の観測写真。恒星本体の直径は画像ではなく数値による縮尺図で表示。
