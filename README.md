@@ -31,3 +31,9 @@ NASAによる承認・推奨を意味しません。
 - JWST本体、南のリング星雲、創造の柱、宇宙の崖、車輪銀河、パンドラ銀河団を追加。
 - 図鑑内の「JWSTが見た宇宙」は7件の観測画像、拡大表示、分類、公式出典・高画質版リンクを収録。観測範囲と実寸を区別。
 - 画像は外部参照（NASA・ESA/Webb共同公開資料）。画像のダウンロード保存は未実施。
+
+## v1.3.0 — 局所銀河群とハッブルの観測図鑑
+- 局所銀河群には NASA GSFC Imagine the Universe! の合成図を掲載。位置関係の目安で、正確な縮尺図ではない。
+- 宇宙図鑑を天体・人工衛星、JWST、ハッブルの3タブに拡張。HDF・HUDF・XDFを収録。
+- 観測画像は異なる距離の銀河を含むため、一つの天体の直径として扱わない。
+- 公式資料: https://imagine.gsfc.nasa.gov/features/cosmic/local_group_info.html 、https://esahubble.org/science/deep_fields/ 。
