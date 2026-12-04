@@ -1,0 +1,24 @@
+# 宇宙のものさし / Cosmic Scale Lab
+
+まなびたねの宇宙学習用 Web アプリ。26の天体・人工衛星・宇宙の広がりを、数値に基づく共通縮尺で体感します。
+
+## 機能
+- 10 m〜10^28 m の対数スケール・自動探検・ジャンプ
+- 任意の2項目を選択する同一縮尺比較、地球・太陽との倍率
+- 天体図鑑（検索・分類）と大きさクイズ
+- スマートフォン、タブレット、PC に対応。依存ライブラリ・APIキー・ログイン不要
+
+## 起動・公開
+index.html をブラウザーで開きます。GitHub Pages は Settings → Pages → Deploy from a branch → main / (root) を選択して公開できます。
+画像はNASA等の公開URLへの参照であり、通信が必要です。画像が読めない環境でも数値と縮尺図は動作します。
+
+## データ・画像の注意
+惑星は平均直径、土星は環を除く本体、人工衛星は全長または全幅。銀河、恒星、観測可能な宇宙には推定値を使用。太陽系の項目は海王星の軌道直径であり太陽系の境界ではありません。
+画像は縮尺の測定用ではありません。実寸比は表示枠で示します。NASA公開画像と想像図には各項目に出典・クレジットを記載。局所銀河群と観測可能な宇宙は写真ではなく広がりの縮尺図です。
+
+- [NASA Solar System Sizes](https://science.nasa.gov/resource/solar-system-sizes/)
+- [NASA Voyager Fact Sheet](https://science.nasa.gov/mission/voyager/fact-sheet/)
+- [NASA Galaxy Sizes](https://science.nasa.gov/universe/exoplanets/our-milky-way-galaxy-how-big-is-space/)
+- [NASA Media Usage Guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+
+NASAによる承認・推奨を意味しません。
