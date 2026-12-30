@@ -10,7 +10,12 @@
 - スマートフォン、タブレット、PC に対応。依存ライブラリ・APIキー・ログイン不要
 
 ## 起動・公開
-index.html をブラウザーで開きます。GitHub Pages は Settings → Pages → Deploy from a branch → main / (root) を選択して公開できます。
+index.html をブラウザーで開きます。
+
+公開元は [Kou-no1/kou-no1.github.io の uchu-scale/](https://github.com/Kou-no1/kou-no1.github.io/tree/main/uchu-scale) のみです。
+このリポジトリの GitHub Pages は有効にしないでください（Branch は None）。
+
+公開URLは https://manabitane.jp/uchu-scale/ です。
 画像はNASA等の公開URLへの参照であり、通信が必要です。画像が読めない環境でも数値と縮尺図は動作します。
 
 ## データ・画像の注意
